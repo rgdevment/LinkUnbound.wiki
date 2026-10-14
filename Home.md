@@ -59,4 +59,4 @@ There is no company behind LinkUnbound. It's one developer who got tired of the 
 
 ---
 
-LinkUnbound is free and open source under the GPL-3.0. The source, the issues and the releases are in the [main repository](https://github.com/rgdevment/LinkUnbound), and the project page is [rgdevment.com/linkunbound](https://rgdevment.com/linkunbound/).
+LinkUnbound is free and open source under the GPL-3.0. The source, the issues and the releases are in the [main repository](https://github.com/rgdevment/LinkUnbound), and the project page is [linkunbound.app](https://www.linkunbound.app/).

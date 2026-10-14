@@ -61,7 +61,7 @@ Está firmado con un certificado autofirmado, porque los de confianza cuestan ci
 Una sola aplicación para Windows *y* macOS, reglas según la aplicación de donde vino el enlace (no solo la dirección), perfiles detectados por sí solos y actualizaciones automáticas firmadas, todo sin escribir un archivo de configuración. El [README](https://github.com/rgdevment/LinkUnbound#alternatives) enumera las alternativas con honestidad, por si otra te queda mejor.
 
 **¿Quién lo hace?**
-Un desarrollador independiente, [@rgdevment](https://github.com/rgdevment), que también hace [Tisty](https://rgdevment.com/tisty/) y [CopyPaste](https://rgdevment.com/copypaste/). Sin empresa, sin inversionistas.
+Un desarrollador independiente, [@rgdevment](https://github.com/rgdevment), que también hace [Tisty](https://www.tisty.app/) y [CoPanda](https://www.copanda.app/). Sin empresa, sin inversionistas.
 
 **¿Cómo puedo apoyarlo?**
 Dale una estrella al repositorio, cuéntale a alguien, o [patrocínalo](https://github.com/sponsors/rgdevment) / [invítale un café](https://buymeacoffee.com/rgdevment). Consulta [[Cómo ayudar|Cómo-ayudar]].

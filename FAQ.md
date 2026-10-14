@@ -61,7 +61,7 @@ It's signed with a self-signed certificate, because trusted ones cost hundreds o
 One app for Windows *and* macOS, rules by the app a link came from (not only the address), profiles detected on their own, and signed automatic updates, all without writing a config file. The [README](https://github.com/rgdevment/LinkUnbound#alternatives) lists the alternatives honestly, in case another one suits you better.
 
 **Who makes it?**
-One independent developer, [@rgdevment](https://github.com/rgdevment), who also makes [Tisty](https://rgdevment.com/tisty/) and [CopyPaste](https://rgdevment.com/copypaste/). No company, no investors.
+One independent developer, [@rgdevment](https://github.com/rgdevment), who also makes [Tisty](https://www.tisty.app/) and [CoPanda](https://www.copanda.app/). No company, no investors.
 
 **How can I support it?**
 Star the repository, tell someone about it, or [sponsor it](https://github.com/sponsors/rgdevment) / [buy a coffee](https://buymeacoffee.com/rgdevment). See [[How to help|How-to-Help]].

@@ -59,4 +59,4 @@ Detrás de LinkUnbound no hay una empresa. Es un desarrollador que se cansó de 
 
 ---
 
-LinkUnbound es libre y de código abierto bajo la GPL-3.0. El código, los reportes y las versiones están en el [repositorio principal](https://github.com/rgdevment/LinkUnbound), y la página del proyecto es [rgdevment.com/linkunbound](https://rgdevment.com/linkunbound/).
+LinkUnbound es libre y de código abierto bajo la GPL-3.0. El código, los reportes y las versiones están en el [repositorio principal](https://github.com/rgdevment/LinkUnbound), y la página del proyecto es [linkunbound.app](https://www.linkunbound.app/).
