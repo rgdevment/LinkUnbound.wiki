@@ -4,6 +4,8 @@
 
 On start, LinkUnbound asks the system which browsers are installed: the registry on Windows, Launch Services on a Mac. Any browser the system knows about shows up, with its icon. Nothing has to be configured.
 
+![The Browsers page: Chrome, Firefox and Vivaldi detected with their profiles, and the form to add a browser by hand](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/04-browsers.png)
+
 For **Chromium-based browsers** (Chrome, Edge, Brave, Vivaldi, Opera, Arc, Chromium and others) it also reads their **profiles**, by the names you gave them, and each profile becomes its own row in the picker. Every channel reads its own profiles, so Chrome Beta doesn't offer Chrome's.
 
 Firefox and its relatives appear as a single row that opens in the profile Firefox chooses. If you want one row per Firefox profile, add a custom browser (below) with `-P "Profile name"` as its argument.

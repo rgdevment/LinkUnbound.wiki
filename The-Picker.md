@@ -3,9 +3,7 @@
 The picker is the small window that appears next to your cursor when a link has no [[rule|Rules]]. It's built to be answered in one keystroke and then get out of the way.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/linkUnbound_2_0_picker_en.png" alt="The classic picker: a list of browsers with keys 1 to 3, the link's site and the app it came from" width="45%"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/linkUnbound_2_0_picker_mosaic_en.png" alt="The tiles picker: one tile per browser and profile" width="45%"/>
+  <img src="https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/02-tiles.png" alt="The picker in its two looks, a list and a sheet of tiles, for a GitHub link that came from Slack"/>
 </p>
 
 ## What it shows

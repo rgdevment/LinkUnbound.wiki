@@ -2,7 +2,7 @@
 
 Open the settings window by double-clicking the tray (or menu bar) icon, with **right-click › Settings**, or with the global shortcut **`Alt+Shift+L`**. It has six pages.
 
-![The LinkUnbound settings window](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/linkUnbound_2_settings_en.png)
+![The LinkUnbound settings window](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/screenshots/settings-en.png)
 
 Closing the window doesn't stop LinkUnbound: the resident keeps receiving links.
 

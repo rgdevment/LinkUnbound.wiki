@@ -2,6 +2,8 @@
 
 Una regla le dice a LinkUnbound *«los enlaces como este se abren siempre ahí»*, para que deje de preguntar. Las creas desde el [[selector|El-selector]] mientras trabajas, o desde **Ajustes › Reglas** antes de necesitarlas.
 
+![La página Reglas: Teams, Slack y algunos sitios van al perfil de trabajo de Vivaldi, otros a Chrome o Firefox](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/es/03-reglas.png)
+
 ## Los cuatro alcances
 
 | Alcance | Se escribe | Coincide con |

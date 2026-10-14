@@ -2,7 +2,7 @@
 
 Abre la ventana de ajustes con doble clic en el ícono de la bandeja (o de la barra de menús), con **clic derecho › Ajustes**, o con el atajo global **`Alt+Shift+L`**. Tiene seis páginas.
 
-![La ventana de ajustes de LinkUnbound](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/linkUnbound_2_settings_es.png)
+![La ventana de ajustes de LinkUnbound](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/screenshots/settings-es.png)
 
 Cerrar la ventana no detiene LinkUnbound: el residente sigue recibiendo los enlaces.
 

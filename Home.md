@@ -16,7 +16,7 @@ LinkUnbound makes itself the default browser and then asks **you**. If you alrea
 
 It runs on **Windows** and **macOS**, it's free and open source, and the links you open never leave your computer.
 
-![The picker next to a link, listing Chrome, Firefox and Vivaldi with their profiles](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/linkUnbound_2_picker.gif)
+![The picker next to a link, listing Chrome, Firefox and Vivaldi with their profiles](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/screenshots/picker.gif)
 
 ## In 30 seconds
 

@@ -16,7 +16,7 @@ LinkUnbound se convierte en el navegador predeterminado y luego **te pregunta a 
 
 Funciona en **Windows** y **macOS**, es gratuito y de código abierto, y los enlaces que abres nunca salen de tu equipo.
 
-![El selector junto a un enlace, con Chrome, Firefox y Vivaldi y sus perfiles](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/linkUnbound_2_picker.gif)
+![El selector junto a un enlace, con Chrome, Firefox y Vivaldi y sus perfiles](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/screenshots/picker.gif)
 
 ## En 30 segundos
 

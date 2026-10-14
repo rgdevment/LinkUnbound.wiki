@@ -3,9 +3,7 @@
 El selector es la ventanita que aparece junto al cursor cuando un enlace no tiene [[regla|Reglas]]. Está pensado para responderse con una tecla y luego quitarse del camino.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/linkUnbound_2_0_picker_en.png" alt="El selector clásico: una lista de navegadores con las teclas 1 a 3, el sitio del enlace y la aplicación de donde vino" width="45%"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/linkUnbound_2_0_picker_mosaic_en.png" alt="El selector en mosaico: una tarjeta por navegador y perfil" width="45%"/>
+  <img src="https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/es/02-mosaicos.png" alt="El selector en sus dos aspectos, una lista y un mosaico, para un enlace de GitHub que llegó desde Slack"/>
 </p>
 
 ## Qué muestra

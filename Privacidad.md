@@ -2,6 +2,8 @@
 
 **Todo queda en tu equipo.** LinkUnbound no tiene cuenta, ni servidor, ni telemetría, ni analítica, ni anuncios. Los enlaces que abres nunca salen de tu equipo. No es una promesa en la que tengas que confiar: el código es [abierto](https://github.com/rgdevment/LinkUnbound) y puedes vigilar su tráfico de red por tu cuenta.
 
+![Nada sale de tu equipo: sin cuentas, sin suscripciones, sin telemetría](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/es/06-privado.png)
+
 Esta página es la versión corta. La política completa es [PRIVACY.md](https://github.com/rgdevment/LinkUnbound/blob/main/PRIVACY.md) en el repositorio (en inglés).
 
 ## Qué guarda
