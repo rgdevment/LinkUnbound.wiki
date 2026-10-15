@@ -43,7 +43,7 @@ Detected browsers and the ones you added; order, hide, duplicate, edit, add, and
 | :-- | :-- | :-- |
 | Appearance | **Theme** | Automatic (follows the system), Light, Dark |
 | | **Language** | Automatic, English, Spanish |
-| | **Picker** | Classic or Tiles. See [[The picker|The-Picker#two-looks]] |
+| | **Picker** | LinkBear, Classic, Tiles or Compact, with a Preview. See [[The picker|The-Picker#four-looks]] |
 | Startup | **Launch at system startup** | The first link of each session opens instantly. On Windows it can also be turned off in Windows Settings › Apps › Startup; on a Mac, in System Settings › General › Login Items |
 | Quick access | **Shortcut to open settings** | Press the button, then the combination you want. *Disabled* removes it. If another app already uses it, it says so |
 | Updates | **Look for new versions in the background** | Every six hours, without opening this window. See [[Updates]] |

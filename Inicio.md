@@ -35,7 +35,7 @@ Funciona en **Windows** y **macOS**, es gratuito y de código abierto, y los enl
 
 | | |
 | :-- | :-- |
-| [El selector](El-selector) | Elegir navegador, ventanas privadas, los dos aspectos y todas las teclas |
+| [El selector](El-selector) | Elegir navegador, ventanas privadas, los cuatro estilos y todas las teclas |
 | [Reglas](Reglas) | Los cuatro alcances, qué regla gana y el aviso con *Deshacer* |
 | [Navegadores y perfiles](Navegadores-y-perfiles) | Qué detecta, los perfiles de Chromium y añadir un navegador a mano |
 | [Ajustes](Ajustes) | Las seis páginas de la ventana de ajustes |

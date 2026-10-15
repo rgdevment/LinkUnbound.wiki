@@ -43,7 +43,7 @@ Los navegadores detectados y los que añadiste; ordenar, ocultar, duplicar, edit
 | :-- | :-- | :-- |
 | Apariencia | **Tema** | Automático (sigue al sistema), Claro, Oscuro |
 | | **Idioma** | Automático, Español, Inglés |
-| | **Selector** | Clásico o Mosaico. Consulta [[El selector|El-selector#dos-aspectos]] |
+| | **Selector** | LinkBear, Clásico, Mosaico o Compacto, con Vista previa. Consulta [[El selector|El-selector#cuatro-estilos]] |
 | Inicio | **Iniciar con el sistema** | El primer enlace de cada sesión se abre al instante. En Windows también se puede desactivar en Configuración › Aplicaciones › Inicio; en Mac, en Ajustes del Sistema › General › Ítems de inicio |
 | Acceso rápido | **Atajo para abrir los ajustes** | Presiona el botón y luego la combinación que quieras. *Desactivado* lo quita. Si otra aplicación ya la usa, te avisa |
 | Actualizaciones | **Buscar versiones nuevas en segundo plano** | Cada seis horas, sin abrir esta ventana. Consulta [[Actualizaciones]] |

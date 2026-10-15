@@ -19,6 +19,7 @@ The list shows nine rows at most; if you have more, the rest scroll underneath.
 | Action | What it does |
 | :-- | :-- |
 | Click a browser, or press **`1`–`9`** | Opens the link there |
+| **`↑`** **`↓`**, then **`Enter`** | Moves between browsers and opens the one chosen |
 | Hold **`Shift`** while choosing | Opens it in a **private window** |
 | **`Ctrl+P`** (`⌘P` on a Mac), or the **Private** pill | Pins the private window, so you don't have to hold Shift |
 | **`Ctrl+C`** (`⌘C`), or *Copy the address* | Copies the link and opens nothing |
@@ -38,7 +39,7 @@ Above the browsers there's a row of **reaches**. The one selected decides what h
 | **The whole site** | The site and all its subdomains | `google.com`, which covers `mail.`, `drive.`, `docs.`… |
 | **From Slack** (the app's name) | Every link that app sends, whatever the address | Everything from Slack |
 
-The row shows two of them and keeps the rest behind **More**. Move between reaches with the **arrow keys** or **`Tab`**, or click them, *then* pick the browser. The label changes to say what you're about to do: *Remember the whole site*, *Remember from Slack*…
+The row shows *Just this time*, *The whole site*, *This URL* and *Subdomain*; **More** holds the one for the app the link came from. Move between reaches with **`←`** **`→`** or **`Tab`**, or click them, *then* pick the browser. The label changes to say what you're about to do: *Remember the whole site*, *Remember from Slack*…
 
 If you also had **Private** on, the rule opens privately every time.
 
@@ -46,14 +47,20 @@ If you also had **Private** on, the rule opens privately every time.
 
 How rules compete and how to change them later is in [[Rules]].
 
-## Two looks
+## Four looks
 
 Under **Settings › Application › Picker**:
 
+- **LinkBear** (the default): LinkUnbound's mascot peeks over the picker, looks at the browser you point to and puts on a mask in private. Browsers sit in cards, three to a row.
 - **Classic**: a compact list, one row per browser and profile.
 - **Tiles**: a sheet of tiles that shows every profile at a glance. Handy when you have many.
+- **Compact**: just the icons in a row, with LinkBear peeking from behind; `←` `→` move between them.
 
-Both answer to the same keys.
+**Preview**, next to the looks, shows the picker over a sample link so you can try a look before keeping it; it opens nothing. With one or two browsers, the empty spaces offer to add a browser or a profile.
+
+The picker sits on the system's own material: **Acrylic** on Windows 11, **Liquid Glass** on macOS 26 and later, and **vibrancy** on earlier macOS. On Windows 10, or with *Reduce transparency* on, it shows a solid sheet.
+
+All four answer to the same keys.
 
 ## Updates in the picker
 

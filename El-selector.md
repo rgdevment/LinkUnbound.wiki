@@ -19,6 +19,7 @@ La lista muestra nueve filas como máximo; si tienes más, el resto se desplaza 
 | Acción | Qué hace |
 | :-- | :-- |
 | Clic en un navegador, o **`1`–`9`** | Abre el enlace ahí |
+| **`↑`** **`↓`**, y luego **`Enter`** | Recorre los navegadores y abre el elegido |
 | Mantener **`Shift`** al elegir | Lo abre en una **ventana privada** |
 | **`Ctrl+P`** (`⌘P` en Mac), o la píldora **Privada** | Fija la ventana privada, para no tener que mantener Shift |
 | **`Ctrl+C`** (`⌘C`), o *Copiar la dirección* | Copia el enlace y no abre nada |
@@ -38,7 +39,7 @@ Sobre los navegadores hay una fila de **alcances**. El que está seleccionado de
 | **Todo el sitio** | El sitio y todos sus subdominios | `google.com`, que cubre `mail.`, `drive.`, `docs.`… |
 | **Desde Slack** (el nombre de la app) | Todo lo que envía esa aplicación, sea cual sea la dirección | Todo lo de Slack |
 
-La fila muestra dos y deja el resto bajo **Más**. Muévete entre alcances con las **flechas** o **`Tab`**, o haz clic en ellos, y *después* elige el navegador. La etiqueta cambia para decirte lo que vas a hacer: *Recordar todo el sitio*, *Recordar desde Slack*…
+La fila muestra *Solo esta vez*, *Todo el sitio*, *Esta URL* y *Subdominio*; **Más** guarda el de la aplicación de donde vino el enlace. Muévete entre alcances con **`←`** **`→`** o **`Tab`**, o haz clic en ellos, y *después* elige el navegador. La etiqueta cambia para decirte lo que vas a hacer: *Recordar todo el sitio*, *Recordar desde Slack*…
 
 Si además tenías **Privada** activada, la regla abre en privado cada vez.
 
@@ -46,14 +47,20 @@ Si además tenías **Privada** activada, la regla abre en privado cada vez.
 
 Cómo compiten las reglas y cómo cambiarlas después está en [[Reglas]].
 
-## Dos aspectos
+## Cuatro estilos
 
 En **Ajustes › Aplicación › Selector**:
 
+- **LinkBear** (el predeterminado): la mascota de LinkUnbound se asoma sobre el selector, mira el navegador que apuntas y se pone antifaz en privado. Los navegadores van en tarjetas, de a tres por fila.
 - **Clásico**: una lista compacta, una fila por navegador y perfil.
 - **Mosaico**: una hoja de tarjetas que muestra todos los perfiles de un vistazo. Útil cuando tienes muchos.
+- **Compacto**: solo los íconos en fila, con LinkBear asomado detrás; `←` `→` los recorren.
 
-Los dos responden a las mismas teclas.
+**Vista previa**, junto a los estilos, muestra el selector con un enlace de ejemplo para que pruebes un estilo antes de quedártelo; no abre nada. Con uno o dos navegadores, los huecos te invitan a añadir otro navegador o un perfil.
+
+El selector usa el material del sistema: **Acrylic** en Windows 11, **Liquid Glass** en macOS 26 o posterior y **vibrancy** en macOS anteriores. En Windows 10, o con *Reducir transparencia* activado, se ve sólido.
+
+Los cuatro responden a las mismas teclas.
 
 ## Actualizaciones en el selector
 
