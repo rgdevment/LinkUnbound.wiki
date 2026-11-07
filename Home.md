@@ -20,14 +20,14 @@ It runs on **Windows** and **macOS**, it's free and open source, and the links y
 
 ## In 30 seconds
 
-1. [[Install it|Installation]] from the Microsoft Store or with Homebrew.
+1. [[Install it|Installation]] from the Microsoft Store, with winget or with Homebrew.
 2. Make it the default browser: the settings window walks you through it ([[First steps|First-Steps]]).
 3. Click any link. The picker appears; press `1`–`9` or click a browser.
 4. Want it to stop asking for that site? Pick a reach (*The whole site*, *From Slack*…) before you choose the browser. That's a rule.
 
 ## Getting started
 
-- [[Installation]]: Microsoft Store, Homebrew or a direct download.
+- [[Installation]]: Microsoft Store, winget, Homebrew or a direct download.
 - [[First steps|First-Steps]]: making it the default browser, and where the app lives.
 - [[How it works|How-It-Works]]: what happens between your click and the browser opening.
 

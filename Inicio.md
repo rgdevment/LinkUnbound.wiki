@@ -20,14 +20,14 @@ Funciona en **Windows** y **macOS**, es gratuito y de código abierto, y los enl
 
 ## En 30 segundos
 
-1. [[Instálalo|Instalación]] desde Microsoft Store o con Homebrew.
+1. [[Instálalo|Instalación]] desde Microsoft Store, con winget o con Homebrew.
 2. Hazlo navegador predeterminado: la ventana de ajustes te guía ([[Primeros pasos|Primeros-pasos]]).
 3. Haz clic en cualquier enlace. Aparece el selector; presiona `1`–`9` o haz clic en un navegador.
 4. ¿Quieres que no vuelva a preguntar por ese sitio? Elige un alcance (*Todo el sitio*, *Desde Slack*…) antes de elegir el navegador. Eso es una regla.
 
 ## Para empezar
 
-- [[Instalación]]: Microsoft Store, Homebrew o descarga directa.
+- [[Instalación]]: Microsoft Store, winget, Homebrew o descarga directa.
 - [[Primeros pasos|Primeros-pasos]]: hacerlo navegador predeterminado y dónde vive la aplicación.
 - [[Cómo funciona|Cómo-funciona]]: qué pasa entre tu clic y el navegador que se abre.
 

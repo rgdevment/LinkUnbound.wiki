@@ -63,7 +63,7 @@ An app that sends a link through `linkunbound://` gets nothing back: not which b
 ## Removing everything
 
 1. **Settings › Maintenance › Remove LinkUnbound from Windows** (on a Mac, *Stop being the default browser*), so links go back to another browser.
-2. Uninstall: Windows Settings › Apps, or drag `LinkUnbound.app` to the Trash (`brew uninstall --cask linkunbound`).
+2. Uninstall: Windows Settings › Apps (`winget uninstall rgdevment.LinkUnbound`), or drag `LinkUnbound.app` to the Trash (`brew uninstall --cask linkunbound`).
 3. Delete the data folder above. On Windows, also `%APPDATA%\LinkUnbound\` if a very old version left it.
 4. On a Mac, optionally: `~/Library/Preferences/dev.rgdevment.linkunbound.plist`, and the login item under System Settings › General › Login Items.
 

@@ -85,7 +85,7 @@ The installer from GitHub is signed with a self-signed certificate. Choose **Kee
 In the issue, tell us:
 
 - your system and its version;
-- the LinkUnbound version (in **Settings › About**) and where you installed it from (Store, GitHub, Homebrew);
+- the LinkUnbound version (in **Settings › About**) and where you installed it from (Store, winget, GitHub, Homebrew);
 - what you did, what you expected, and what happened instead;
 - the app the link came from, and the browser you expected.
 

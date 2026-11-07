@@ -85,7 +85,7 @@ El instalador de GitHub está firmado con un certificado autofirmado. Elige **Co
 En el reporte, cuéntanos:
 
 - tu sistema y su versión;
-- la versión de LinkUnbound (en **Ajustes › Acerca de**) y de dónde la instalaste (Store, GitHub, Homebrew);
+- la versión de LinkUnbound (en **Ajustes › Acerca de**) y de dónde la instalaste (Store, winget, GitHub, Homebrew);
 - qué hiciste, qué esperabas y qué pasó en cambio;
 - la aplicación de donde vino el enlace y el navegador que esperabas.
 

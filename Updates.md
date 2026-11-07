@@ -6,6 +6,7 @@ How LinkUnbound updates depends on where you installed it from.
 | :-- | :-- |
 | **Microsoft Store** | Through the Store, like any other Store app. LinkUnbound never reads the release feed |
 | **GitHub installer** (`.exe`) | Itself, with one press |
+| **winget** | Itself, with one press, like a downloaded copy. `winget upgrade --all` skips it; `winget upgrade rgdevment.LinkUnbound` works |
 | **Homebrew** | Itself, with one press, like a downloaded copy. `brew upgrade` works as well |
 | **Disk image** (`.dmg`) | Itself, with one press, once it's in Applications |
 

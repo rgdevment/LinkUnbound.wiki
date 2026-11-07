@@ -63,7 +63,7 @@ Una aplicación que envía un enlace por `linkunbound://` no recibe nada de vuel
 ## Borrarlo todo
 
 1. **Ajustes › Mantenimiento › Quitar LinkUnbound de Windows** (en Mac, *Dejar de ser el navegador predeterminado*), para que los enlaces vuelvan a otro navegador.
-2. Desinstala: Configuración de Windows › Aplicaciones, o arrastra `LinkUnbound.app` a la papelera (`brew uninstall --cask linkunbound`).
+2. Desinstala: Configuración de Windows › Aplicaciones (`winget uninstall rgdevment.LinkUnbound`), o arrastra `LinkUnbound.app` a la papelera (`brew uninstall --cask linkunbound`).
 3. Borra la carpeta de datos de arriba. En Windows, también `%APPDATA%\LinkUnbound\` si una versión muy antigua la dejó.
 4. En Mac, si quieres: `~/Library/Preferences/dev.rgdevment.linkunbound.plist` y el ítem de inicio en Ajustes del Sistema › General › Ítems de inicio.
 

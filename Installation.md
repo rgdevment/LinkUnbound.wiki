@@ -11,6 +11,14 @@
 
 [Get LinkUnbound from the Microsoft Store](https://apps.microsoft.com/detail/9N9F7C8Q43KC). One click, no security warnings, and the Store keeps it up to date.
 
+### winget
+
+```powershell
+winget install rgdevment.LinkUnbound
+```
+
+The Windows Package Manager takes the same installer from GitHub Releases, checks it against the hash in its catalogue, and installs it for your user. From then on LinkUnbound keeps itself up to date, so `winget upgrade --all` leaves it alone; `winget upgrade rgdevment.LinkUnbound` still works when you name it.
+
 ### Standalone installer
 
 Download the `.exe` from [GitHub Releases](https://github.com/rgdevment/LinkUnbound/releases/latest) and run it. The installer:
@@ -63,7 +71,7 @@ Go to [[First steps|First-Steps]]: LinkUnbound does nothing until it's the defau
 
 ## Uninstalling
 
-**Windows:** Settings › Apps › LinkUnbound › Uninstall (or the standalone uninstaller). Your rules and browsers are kept unless you delete `%LOCALAPPDATA%\LinkUnbound\` too.
+**Windows:** Settings › Apps › LinkUnbound › Uninstall (or the standalone uninstaller, or `winget uninstall rgdevment.LinkUnbound`). Your rules and browsers are kept unless you delete `%LOCALAPPDATA%\LinkUnbound\` too.
 
 **macOS:** drag `LinkUnbound.app` to the Trash, or `brew uninstall --cask linkunbound`. To leave nothing behind, also delete `~/Library/Application Support/LinkUnbound/`.
 

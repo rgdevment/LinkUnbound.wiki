@@ -6,6 +6,7 @@ Cómo se actualiza LinkUnbound depende de dónde lo instalaste.
 | :-- | :-- |
 | **Microsoft Store** | Por la Store, como cualquier otra aplicación de la Store. LinkUnbound nunca lee el canal de versiones |
 | **Instalador de GitHub** (`.exe`) | Solo, con un clic |
+| **winget** | Solo, con un clic, como una copia descargada. `winget upgrade --all` lo omite; `winget upgrade rgdevment.LinkUnbound` funciona |
 | **Homebrew** | Solo, con un clic, como una copia descargada. `brew upgrade` también funciona |
 | **Imagen de disco** (`.dmg`) | Solo, con un clic, una vez que está en Aplicaciones |
 
