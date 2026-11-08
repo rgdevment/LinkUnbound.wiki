@@ -32,6 +32,7 @@ Un certificado de firma de código de confianza cuesta entre 200 y 800 dólares 
 
 ```bash
 brew tap rgdevment/tap
+brew trust rgdevment/tap
 brew install --cask linkunbound
 ```
 

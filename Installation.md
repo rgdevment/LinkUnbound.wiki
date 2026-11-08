@@ -32,6 +32,7 @@ A trusted code-signing certificate costs between 200 and 800 dollars a year. The
 
 ```bash
 brew tap rgdevment/tap
+brew trust rgdevment/tap
 brew install --cask linkunbound
 ```
 
