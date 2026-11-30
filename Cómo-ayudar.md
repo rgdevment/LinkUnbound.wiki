@@ -6,7 +6,7 @@ LinkUnbound lo hace una sola persona en su tiempo libre. Toda ayuda cuenta, y ca
 
 - **Informa un error**: [abre un reporte](https://github.com/rgdevment/LinkUnbound/issues/new). Adjuntar un [informe de diagnóstico](Solución-de-problemas#armar-un-informe) ahorra muchas idas y vueltas.
 - **Un navegador que no detecta**, o un argumento de ventana privada que no conoce: di cuál, con su versión y tu sistema.
-- **Ideas**: lo que te gustaría que hiciera un selector de navegador. [Discussions](https://github.com/rgdevment/LinkUnbound/discussions) es el lugar para preguntas abiertas.
+- **Ideas**: lo que te gustaría que hiciera un selector de navegador. [Propón una idea](https://github.com/rgdevment/LinkUnbound/issues/new?template=idea.yml), o [haz una pregunta](https://github.com/rgdevment/LinkUnbound/issues/new?template=question.yml) cuando algo no quede claro.
 - **Problemas de seguridad**: en privado, como explica [SECURITY.md](https://github.com/rgdevment/LinkUnbound/blob/main/SECURITY.md), nunca en un reporte público.
 
 ## Corre la voz

@@ -6,7 +6,7 @@ LinkUnbound is made by one person in their spare time. Every kind of help counts
 
 - **Report a bug**: [open an issue](https://github.com/rgdevment/LinkUnbound/issues/new). A [diagnostic report](Troubleshooting#putting-together-a-report) attached saves a lot of back and forth.
 - **A browser it doesn't detect**, or a private-window switch it doesn't know: say which, with its version and system.
-- **Ideas**: what you wish a browser picker did. [Discussions](https://github.com/rgdevment/LinkUnbound/discussions) is the place for open questions.
+- **Ideas**: what you wish a browser picker did. [Share an idea](https://github.com/rgdevment/LinkUnbound/issues/new?template=idea.yml), or [ask a question](https://github.com/rgdevment/LinkUnbound/issues/new?template=question.yml) when something is unclear.
 - **Security problems**: privately, as described in [SECURITY.md](https://github.com/rgdevment/LinkUnbound/blob/main/SECURITY.md), never in a public issue.
 
 ## Spread the word
