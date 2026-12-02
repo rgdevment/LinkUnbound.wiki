@@ -27,12 +27,14 @@ Dentro hay estos archivos:
 | :-- | :-- |
 | `meta.json` | El nombre de tu idioma, escrito en tu idioma (`"name": "Deutsch"`). Es lo que muestra el selector de idioma. |
 | `app/settings.json` | La ventana de Ajustes. El archivo más grande. |
-| `app/macos.json` | Textos de Ajustes que solo aparecen en macOS. |
+| `app/settings.macos.json` | Los mismos textos de Ajustes, con la redacción para macOS. |
 | `shell/picker.json` | El selector: la ventana que se abre con un enlace. |
 | `shell/tray.json` | El menú de la bandeja (barra de menús). |
 | `shell/notices.json` | Avisos y mensajes de la app. |
 | `shell/update.json` | Mensajes de actualización. |
 | `shell/report.json` | La ventana del informe de problemas. |
+
+Un archivo con nombre `<nombre>.<plataforma>.json`, como `settings.macos.json`, es una variante: repite algunas claves de `<nombre>.json` con la redacción para ese sistema, y solo esas. Tradúcelo como los demás.
 
 La carpeta [`en`](https://github.com/rgdevment/LinkUnbound/tree/main/locales/en) es la referencia: si luego se añade un archivo ahí, todos los idiomas reciben el mismo.
 
