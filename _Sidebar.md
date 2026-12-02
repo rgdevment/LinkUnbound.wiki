@@ -24,6 +24,7 @@
 - [[Solución de problemas|Solución-de-problemas]]
 - [[Preguntas frecuentes|Preguntas-frecuentes]]
 - [[Cómo ayudar|Cómo-ayudar]]
+- [[Traducir]]
 
 </details>
 
@@ -51,5 +52,6 @@
 - [[Troubleshooting]]
 - [[FAQ]]
 - [[How to help|How-to-Help]]
+- [[Translating]]
 
 </details>

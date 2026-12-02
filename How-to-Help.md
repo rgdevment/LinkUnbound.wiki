@@ -24,12 +24,7 @@ If you can't or don't want to, that's completely fine.
 
 ## Translate
 
-The interface is in English and Spanish. To add a language, you translate two catalogues:
-
-- `crates/linkunbound-core/src/i18n.rs`: the picker, the notice, the tray and the update strip.
-- `app/src/i18n.ts`: the settings window.
-
-Neutral register, no regional variants. The steps are in [CONTRIBUTING.md](https://github.com/rgdevment/LinkUnbound/blob/main/CONTRIBUTING.md#adding-a-translation). This wiki can be translated too.
+You don't need to code. A language is a folder, `locales/<code>/`, that copies `locales/en/`; you translate the texts inside and send it from the GitHub website. What you leave untranslated shows in the base language or in English. The step by step is in [[Translating]].
 
 ## Write code
 

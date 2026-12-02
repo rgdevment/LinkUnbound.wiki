@@ -24,12 +24,7 @@ Si no puedes o no quieres, no pasa nada.
 
 ## Traduce
 
-La interfaz está en inglés y español. Para añadir un idioma se traducen dos catálogos:
-
-- `crates/linkunbound-core/src/i18n.rs`: el selector, el aviso, la bandeja y la franja de actualización.
-- `app/src/i18n.ts`: la ventana de ajustes.
-
-Registro neutro, sin variantes regionales. Los pasos están en [CONTRIBUTING.md](https://github.com/rgdevment/LinkUnbound/blob/main/CONTRIBUTING.md#adding-a-translation). Este wiki también se puede traducir.
+No hace falta programar. Un idioma es una carpeta, `locales/<código>/`, que copia `locales/en/`; traduces los textos de dentro y la envías desde la web de GitHub. Lo que dejes sin traducir sale en el idioma base o en inglés. El paso a paso está en [[Traducir]].
 
 ## Programa
 
