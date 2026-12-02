@@ -1,6 +1,6 @@
 # Privacy
 
-**Everything stays on your computer.** LinkUnbound has no account, no server, no telemetry, no analytics and no ads. The links you open never leave your machine. This isn't a promise you have to trust: the code is [open](https://github.com/rgdevment/LinkUnbound), and you can watch its network traffic yourself.
+**Everything stays on your computer.** TaBear has no account, no server, no telemetry, no analytics and no ads. The links you open never leave your machine. This isn't a promise you have to trust: the code is [open](https://github.com/rgdevment/LinkUnbound), and you can watch its network traffic yourself.
 
 ![Nothing leaves your computer: no accounts, no subscriptions, no telemetry](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/06-private.png)
 
@@ -20,7 +20,7 @@ This page is the short version. The full policy is [PRIVACY.md](https://github.c
 ## What it never keeps
 
 - **No history of links.** An address is held in memory while it's routed, and then forgotten. It reaches the disk only inside a rule you asked to remember for *that exact address*.
-- **Nothing about the app a link came from**, beyond its name. To offer "everything from Slack", LinkUnbound reads which app was in front when the link arrived: its name and identifier, never its windows, title or contents. It's written to disk only when you save a rule for that app.
+- **Nothing about the app a link came from**, beyond its name. To offer "everything from Slack", TaBear reads which app was in front when the link arrived: its name and identifier, never its windows, title or contents. It's written to disk only when you save a rule for that app.
 
 > A rule for **This URL** keeps the whole address, query string included, because that's what it has to match. If a link carries a session or a reset token, choose the subdomain or the site instead.
 
@@ -33,11 +33,11 @@ This page is the short version. The full policy is [PRIVACY.md](https://github.c
 
 Paste the path into the File Explorer address bar, or in Finder use **Go › Go to Folder…** (`⇧⌘G`). Every file is plain JSON or text: you can open and read them.
 
-On a Mac, setting LinkUnbound as the default also records which browser held that role before (only its identifier), so *Stop being the default browser* can give the links back to it.
+On a Mac, setting TaBear as the default also records which browser held that role before (only its identifier), so *Stop being the default browser* can give the links back to it.
 
 ## The network
 
-LinkUnbound makes one request on its own: reading the version number of the latest release from GitHub (`raw.githubusercontent.com/rgdevment/LinkUnbound/manifest/…`). It's read-only, carries no data about you, gives up after five seconds, and fails silently. Details and how to turn it off are in [[Updates]].
+TaBear makes one request on its own: reading the version number of the latest release from GitHub (`raw.githubusercontent.com/rgdevment/LinkUnbound/manifest/…`). It's read-only, carries no data about you, gives up after five seconds, and fails silently. Details and how to turn it off are in [[Updates]].
 
 The only other download is the installer of a new version, and only when you press **Update**. A Microsoft Store copy doesn't do either: it asks the Store.
 
@@ -52,7 +52,7 @@ Only the latest 200 lines are kept. The log never leaves your computer unless yo
 
 ## The diagnostic report
 
-**Settings › About › Save report…** writes a single Markdown file, `linkunbound-diagnostics.md` (`linkunbound-diagnostico.md` in Spanish), and the message on screen says exactly where it was saved. It contains the version, your system, the registration status, your browsers' names, your preferences, your rules and the error log. It does **not** contain the addresses you open. It isn't sent anywhere: you decide whether to attach it to an issue.
+**Settings › About › Save report…** writes a single Markdown file, `tabear-diagnostics.md` (`tabear-diagnostico.md` in Spanish), and the message on screen says exactly where it was saved. It contains the version, your system, the registration status, your browsers' names, your preferences, your rules and the error log. It does **not** contain the addresses you open. It isn't sent anywhere: you decide whether to attach it to an issue.
 
 It does name the sites you have rules for and the apps they're tied to. Read it before posting it publicly.
 
@@ -62,11 +62,11 @@ An app that sends a link through `linkunbound://` gets nothing back: not which b
 
 ## Removing everything
 
-1. **Settings › Maintenance › Remove LinkUnbound from Windows** (on a Mac, *Stop being the default browser*), so links go back to another browser.
-2. Uninstall: Windows Settings › Apps (`winget uninstall rgdevment.LinkUnbound`), or drag `LinkUnbound.app` to the Trash (`brew uninstall --cask linkunbound`).
+1. **Settings › Maintenance › Remove TaBear from Windows** (on a Mac, *Stop being the default browser*), so links go back to another browser.
+2. Uninstall: Windows Settings › Apps (`winget uninstall rgdevment.TaBear`), or drag `TaBear.app` to the Trash (`brew uninstall --cask tabear`).
 3. Delete the data folder above. On Windows, also `%APPDATA%\LinkUnbound\` if a very old version left it.
 4. On a Mac, optionally: `~/Library/Preferences/dev.rgdevment.linkunbound.plist`, and the login item under System Settings › General › Login Items.
 
-After that, nothing of LinkUnbound is left on your system.
+After that, nothing of TaBear is left on your system.
 
 **Settings › Maintenance › Reset the configuration** is the in-between option: it deletes every rule and browser without uninstalling.

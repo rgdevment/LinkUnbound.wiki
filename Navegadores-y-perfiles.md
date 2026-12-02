@@ -1,8 +1,8 @@
 # Navegadores y perfiles
 
-## Qué detecta LinkUnbound
+## Qué detecta TaBear
 
-Al iniciar, LinkUnbound le pregunta al sistema qué navegadores hay instalados: el registro en Windows, Launch Services en Mac. Cualquier navegador que el sistema conozca aparece, con su ícono. No hay que configurar nada.
+Al iniciar, TaBear le pregunta al sistema qué navegadores hay instalados: el registro en Windows, Launch Services en Mac. Cualquier navegador que el sistema conozca aparece, con su ícono. No hay que configurar nada.
 
 ![La página Navegadores: Chrome, Firefox y Vivaldi detectados con sus perfiles, y el formulario para agregar uno a mano](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/es/04-navegadores.png)
 
@@ -12,7 +12,7 @@ Firefox y sus parientes aparecen como una sola fila que abre en el perfil que Fi
 
 ## Ventanas privadas
 
-LinkUnbound conoce el argumento de ventana privada que espera cada familia:
+TaBear conoce el argumento de ventana privada que espera cada familia:
 
 | Familia | Argumento |
 | :-- | :-- |

@@ -25,7 +25,7 @@ La lista muestra nueve filas como máximo; si tienes más, el resto se desplaza 
 | **`Ctrl+C`** (`⌘C`), o *Copiar la dirección* | Copia el enlace y no abre nada |
 | **`Esc`**, o clic fuera | Cierra el selector sin abrir nada |
 
-Un navegador sin modo privado (o uno personalizado sin su *argumento de ventana privada*) no puede abrirse en privado; LinkUnbound no adivina el argumento, porque uno equivocado hace que algunos navegadores abran una página de error.
+Un navegador sin modo privado (o uno personalizado sin su *argumento de ventana privada*) no puede abrirse en privado; TaBear no adivina el argumento, porque uno equivocado hace que algunos navegadores abran una página de error.
 
 ## Recordar la elección: los alcances
 
@@ -51,10 +51,10 @@ Cómo compiten las reglas y cómo cambiarlas después está en [[Reglas]].
 
 En **Ajustes › Aplicación › Selector**:
 
-- **LinkBear** (el predeterminado): la mascota de LinkUnbound se asoma sobre el selector, mira el navegador que apuntas y se pone antifaz en privado. Los navegadores van en tarjetas, de a tres por fila.
+- **TaBear** (el predeterminado): TaBear se asoma sobre el selector, mira el navegador que apuntas y se pone antifaz en privado. Los navegadores van en tarjetas, de a tres por fila.
 - **Clásico**: una lista compacta, una fila por navegador y perfil.
 - **Mosaico**: una hoja de tarjetas que muestra todos los perfiles de un vistazo. Útil cuando tienes muchos.
-- **Compacto**: solo los íconos en fila, con LinkBear asomado detrás; `←` `→` los recorren.
+- **Compacto**: solo los íconos en fila, con TaBear asomado detrás; `←` `→` los recorren.
 
 **Vista previa**, junto a los estilos, muestra el selector con un enlace de ejemplo para que pruebes un estilo antes de quedártelo; no abre nada. Con uno o dos navegadores, los huecos te invitan a añadir otro navegador o un perfil.
 
@@ -64,7 +64,7 @@ Los cuatro responden a las mismas teclas.
 
 ## Actualizaciones en el selector
 
-Cuando hay una versión nueva, aparece una franja arriba del selector: *Versión 2.x lista*, con **Actualizar** y **Ahora no**. Al presionar Actualizar se instala y LinkUnbound se reinicia solo. Más en [[Actualizaciones]].
+Cuando hay una versión nueva, aparece una franja arriba del selector: *Versión 2.x lista*, con **Actualizar** y **Ahora no**. Al presionar Actualizar se instala y TaBear se reinicia solo. Más en [[Actualizaciones]].
 
 ## Cuando algo falla
 

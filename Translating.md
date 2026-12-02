@@ -1,8 +1,8 @@
-# Translating LinkUnbound
+# Translating TaBear
 
 > Source of truth: [TRANSLATING.md](https://github.com/rgdevment/LinkUnbound/blob/main/TRANSLATING.md) in the repository. This page says the same.
 
-You can bring LinkUnbound to your language, or fix a translation that reads
+You can bring TaBear to your language, or fix a translation that reads
 wrong, **without writing any code**. A translation is a folder of text files,
 and you can write it and send it from the GitHub website. It takes an afternoon
 at most, and you can stop halfway: what is not translated simply shows in the
@@ -241,4 +241,4 @@ will help.
   [License and Rights](https://github.com/rgdevment/LinkUnbound/blob/main/CONTRIBUTING.md#license-and-rights).
 
 Thank you. A translation is the most useful thing a person who does not code can
-give to LinkUnbound.
+give to TaBear.

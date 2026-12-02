@@ -1,6 +1,6 @@
 # Enlaces desde otras apps
 
-Cualquier aplicación puede entregarle un enlace a LinkUnbound mediante su propia dirección, **`linkunbound://`**, incluso cuando LinkUnbound *no* es el navegador predeterminado. El enlace pasa por las mismas reglas y el mismo selector que un clic.
+Cualquier aplicación puede entregarle un enlace a TaBear mediante su propia dirección, **`linkunbound://`**, incluso cuando TaBear *no* es el navegador predeterminado. El enlace pasa por las mismas reglas y el mismo selector que un clic.
 
 Está pensado para desarrolladores que quieren que su aplicación respete las elecciones de navegador de quien la usa, y para usuarios avanzados con scripts, lanzadores o herramientas de automatización.
 
@@ -42,7 +42,7 @@ open "linkunbound://open?url=https%3A%2F%2Fexample.com"
 - No se devuelve nada. La aplicación que envió el enlace no puede saber qué navegador lo abrió, si decidió una regla ni cuáles son las reglas. Tampoco sabe si se canceló.
 - La dirección se mantiene en memoria mientras se reparte, como cualquier otro enlace. Consulta [[Privacidad]].
 
-## Comprobar que LinkUnbound está instalado
+## Comprobar que TaBear está instalado
 
 Pregúntale al sistema si el esquema existe antes de usarlo, y abre el enlace normal cuando nadie responda.
 
@@ -57,5 +57,5 @@ Si la respuesta es `OpenWith.exe`, tómalo como *no instalado*: es Windows ofrec
 
 ## Notas
 
-- El esquema lo registra el instalador en Windows y lo declara la propia aplicación en Mac, así que desaparece al desinstalar LinkUnbound. **Quitar LinkUnbound de Windows** en Ajustes › Mantenimiento también lo quita.
+- El esquema lo registra el instalador en Windows y lo declara la propia aplicación en Mac, así que desaparece al desinstalar TaBear. **Quitar TaBear de Windows** en Ajustes › Mantenimiento también lo quita.
 - El origen que muestra el selector sigue siendo la aplicación que estaba al frente, como en cualquier enlace.

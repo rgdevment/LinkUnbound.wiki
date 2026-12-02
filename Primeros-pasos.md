@@ -1,6 +1,6 @@
 # Primeros pasos
 
-LinkUnbound solo ve un enlace cuando el sistema se lo envía, así que lo único que hay que hacer después de instalarlo es convertirlo en el **navegador predeterminado**. Al abrir LinkUnbound a mano, desde el menú Inicio o desde Aplicaciones, aparece su ventana de ajustes; la página **Enlaces** es donde se hace.
+TaBear solo ve un enlace cuando el sistema se lo envía, así que lo único que hay que hacer después de instalarlo es convertirlo en el **navegador predeterminado**. Al abrir TaBear a mano, desde el menú Inicio o desde Aplicaciones, aparece su ventana de ajustes; la página **Enlaces** es donde se hace.
 
 ## Hazlo navegador predeterminado
 
@@ -8,20 +8,20 @@ LinkUnbound solo ve un enlace cuando el sistema se lo envía, así que lo único
 
 Windows no deja que ninguna aplicación se haga predeterminada por sí misma: la eliges tú en la Configuración de Windows.
 
-1. En los ajustes de LinkUnbound, página **Enlaces**, presiona **Abrir Configuración** junto a *Elegir LinkUnbound en Windows*.
-2. La Configuración de Windows se abre en LinkUnbound. Establécelo como predeterminado.
+1. En los ajustes de TaBear, página **Enlaces**, presiona **Abrir Configuración** junto a *Elegir TaBear en Windows*.
+2. La Configuración de Windows se abre en TaBear. Establécelo como predeterminado.
 3. En esa misma página de Windows también puedes elegirlo para `.html`, `.pdf` y otros documentos web, si quieres que pasen por el selector.
 
-De vuelta en LinkUnbound, **Enlaces** ahora dice *LinkUnbound recibe los enlaces de este equipo*, con cuántas asociaciones tiene (por ejemplo *7 de 9 asociaciones*).
+De vuelta en TaBear, **Enlaces** ahora dice *TaBear recibe los enlaces de este equipo*, con cuántas asociaciones tiene (por ejemplo *7 de 9 asociaciones*).
 
 Una copia de Microsoft Store la registra su paquete, así que se elige en **Configuración › Aplicaciones › Aplicaciones predeterminadas** de Windows.
 
 ### macOS
 
-1. En los ajustes de LinkUnbound, página **Enlaces**, presiona **Establecer** bajo *Establecer como navegador predeterminado*.
-2. macOS te pide confirmación: elige **Usar «LinkUnbound»**.
+1. En los ajustes de TaBear, página **Enlaces**, presiona **Establecer** bajo *Establecer como navegador predeterminado*.
+2. macOS te pide confirmación: elige **Usar «TaBear»**.
 
-Listo. Los archivos `.html` y `.xhtml` locales también pasan por LinkUnbound; los `.svg`, solo si lo eliges para ellos en el Finder.
+Listo. Los archivos `.html` y `.xhtml` locales también pasan por TaBear; los `.svg`, solo si lo eliges para ellos en el Finder.
 
 Si el botón no funciona, puedes hacer lo mismo desde **Ajustes del Sistema › Escritorio y Dock › Navegador web por omisión**.
 
@@ -37,7 +37,7 @@ Cuando notes que siempre respondes lo mismo para un sitio o una aplicación, cre
 
 ## Dónde vive la aplicación
 
-LinkUnbound funciona en segundo plano, en la **bandeja del sistema** en Windows y en la **barra de menús** en Mac. No aparece en el Dock ni en la barra de tareas.
+TaBear funciona en segundo plano, en la **bandeja del sistema** en Windows y en la **barra de menús** en Mac. No aparece en el Dock ni en la barra de tareas.
 
 - **Doble clic** en el ícono, o **clic derecho › Ajustes**, abre la ventana de ajustes.
 - **Clic derecho › Salir** lo detiene. Cerrar la ventana de ajustes *no* lo detiene: la parte que recibe los enlaces sigue funcionando.
