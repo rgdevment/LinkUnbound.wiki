@@ -9,25 +9,25 @@
 
 ### Microsoft Store (recommended)
 
-[Get TaBear from the Microsoft Store](https://apps.microsoft.com/detail/9N9F7C8Q43KC). One click, no security warnings, and the Store keeps it up to date.
+[Get tabear from the Microsoft Store](https://apps.microsoft.com/detail/9N9F7C8Q43KC). One click, no security warnings, and the Store keeps it up to date.
 
 ### winget
 
 ```powershell
-winget install rgdevment.TaBear
+winget install rgdevment.LinkUnbound
 ```
 
-The Windows Package Manager takes the same installer from GitHub Releases, checks it against the hash in its catalogue, and installs it for your user (`rgdevment.LinkUnbound` also installs TaBear). From then on TaBear keeps itself up to date, so `winget upgrade --all` leaves it alone; `winget upgrade rgdevment.TaBear` still works when you name it.
+The Windows Package Manager takes the same installer from GitHub Releases, checks it against the hash in its catalogue, and installs it for your user. From then on tabear keeps itself up to date, so `winget upgrade --all` leaves it alone; `winget upgrade rgdevment.LinkUnbound` still works when you name it.
 
 ### Standalone installer
 
 Download the `.exe` from [GitHub Releases](https://github.com/rgdevment/LinkUnbound/releases/latest) and run it. The installer:
 
-1. registers TaBear as a browser Windows can offer,
+1. registers tabear as a browser Windows can offer,
 2. starts it, so it is already in the tray,
 3. offers to remove LinkUnbound 1.x if it finds it (see [[Coming from 1.x|Coming-From-1.x]]).
 
-**Security warnings.** TaBear is an independent project, and the installer is signed with a self-signed certificate. Because of that:
+**Security warnings.** tabear is an independent project, and the installer is signed with a self-signed certificate. Because of that:
 
 - Chrome or Edge may hold the download: choose **Keep** or **Keep anyway**.
 - SmartScreen may say *Windows protected your PC*: choose **More info › Run anyway**. It only happens once.
@@ -63,16 +63,16 @@ Download the `.dmg` from [GitHub Releases](https://github.com/rgdevment/LinkUnbo
 
 Apple menu › **About This Mac** says which chip yours has.
 
-Open the image and **drag TaBear to Applications**. Then open it from Applications, not from the disk image: a copy running from the image can't be set as the default browser, because the path it would register disappears once the image is ejected. Settings warns you if you try.
+Open the image and **drag tabear to Applications**. Then open it from Applications, not from the disk image: a copy running from the image can't be set as the default browser, because the path it would register disappears once the image is ejected. Settings warns you if you try.
 
 ## After installing
 
-Go to [[First steps|First-Steps]]: TaBear does nothing until it's the default browser.
+Go to [[First steps|First-Steps]]: tabear does nothing until it's the default browser.
 
 ## Uninstalling
 
-**Windows:** Settings › Apps › TaBear › Uninstall (or the standalone uninstaller, or `winget uninstall rgdevment.TaBear`). Your rules and browsers are kept unless you delete `%LOCALAPPDATA%\LinkUnbound\` too.
+**Windows:** Settings › Apps › tabear › Uninstall (or the standalone uninstaller, or `winget uninstall rgdevment.LinkUnbound`). Your rules and browsers are kept unless you delete `%LOCALAPPDATA%\LinkUnbound\` too.
 
-**macOS:** drag `TaBear.app` to the Trash, or `brew uninstall --cask tabear` (Homebrew migrates the old `linkunbound` cask automatically). To leave nothing behind, also delete `~/Library/Application Support/LinkUnbound/`.
+**macOS:** drag `tabear.app` to the Trash, or `brew uninstall --cask tabear` (Homebrew migrates the old `linkunbound` cask automatically). To leave nothing behind, also delete `~/Library/Application Support/LinkUnbound/`.
 
-Before uninstalling, it's worth using **Settings › Maintenance › Remove TaBear from Windows** (or *Stop being the default browser* on a Mac), so the links go back to another browser cleanly. More in [[Privacy|Privacy#removing-everything]].
+Before uninstalling, it's worth using **Settings › Maintenance › Remove tabear from Windows** (or *Stop being the default browser* on a Mac), so the links go back to another browser cleanly. More in [[Privacy|Privacy#removing-everything]].

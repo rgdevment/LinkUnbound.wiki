@@ -1,8 +1,8 @@
 # Browsers and profiles
 
-## What TaBear detects
+## What tabear detects
 
-On start, TaBear asks the system which browsers are installed: the registry on Windows, Launch Services on a Mac. Any browser the system knows about shows up, with its icon. Nothing has to be configured.
+On start, tabear asks the system which browsers are installed: the registry on Windows, Launch Services on a Mac. Any browser the system knows about shows up, with its icon. Nothing has to be configured.
 
 ![The Browsers page: Chrome, Firefox and Vivaldi detected with their profiles, and the form to add a browser by hand](https://raw.githubusercontent.com/rgdevment/LinkUnbound/main/resources/assets/store/screenshots/en/04-browsers.png)
 
@@ -12,7 +12,7 @@ Firefox and its relatives appear as a single row that opens in the profile Firef
 
 ## Private windows
 
-TaBear knows the private-window switch each family expects:
+tabear knows the private-window switch each family expects:
 
 | Family | Switch |
 | :-- | :-- |

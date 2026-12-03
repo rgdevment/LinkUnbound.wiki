@@ -1,6 +1,6 @@
 # First steps
 
-TaBear only sees a link when the system sends it there, so the one thing to do after installing is make it the **default browser**. Opening TaBear by hand, from the Start menu or from Applications, brings up its settings window; the **Links** page is where that happens.
+tabear only sees a link when the system sends it there, so the one thing to do after installing is make it the **default browser**. Opening tabear by hand, from the Start menu or from Applications, brings up its settings window; the **Links** page is where that happens.
 
 ## Make it the default browser
 
@@ -8,20 +8,20 @@ TaBear only sees a link when the system sends it there, so the one thing to do a
 
 Windows doesn't let any application make itself the default: you choose it in Windows' own Settings.
 
-1. In TaBear's settings, page **Links**, press **Open Settings** beside *Choose TaBear in Windows*.
-2. Windows Settings opens on TaBear. Set it as the default.
+1. In tabear's settings, page **Links**, press **Open Settings** beside *Choose tabear in Windows*.
+2. Windows Settings opens on tabear. Set it as the default.
 3. On the same Windows page you can also pick it for `.html`, `.pdf` and other web documents, if you want those to go through the picker too.
 
-Back in TaBear, **Links** now says *TaBear receives the links of this computer*, with how many associations it holds (for example *7 of 9 associations*).
+Back in tabear, **Links** now says *tabear receives the links of this computer*, with how many associations it holds (for example *7 of 9 associations*).
 
 A copy from the Microsoft Store is registered by its package, so it's chosen under Windows **Settings › Apps › Default apps**.
 
 ### macOS
 
-1. In TaBear's settings, page **Links**, press **Set** under *Set as the default browser*.
-2. macOS asks you to confirm: choose **Use "TaBear"**.
+1. In tabear's settings, page **Links**, press **Set** under *Set as the default browser*.
+2. macOS asks you to confirm: choose **Use "tabear"**.
 
-That's it. Local `.html` and `.xhtml` files also go through TaBear; `.svg` only if you choose it for them in Finder.
+That's it. Local `.html` and `.xhtml` files also go through tabear; `.svg` only if you choose it for them in Finder.
 
 If the button doesn't work, you can do the same from **System Settings › Desktop & Dock › Default web browser**.
 
@@ -37,7 +37,7 @@ When you notice you always answer the same thing for a site or an app, make a [[
 
 ## Where the app lives
 
-TaBear runs in the background, in the **system tray** on Windows and the **menu bar** on a Mac. It doesn't appear in the Dock or the taskbar.
+tabear runs in the background, in the **system tray** on Windows and the **menu bar** on a Mac. It doesn't appear in the Dock or the taskbar.
 
 - **Double-click** the icon, or **right-click › Settings**, to open the settings window.
 - **Right-click › Exit** stops it. Closing the settings window does *not* stop it: the part that receives links keeps running.

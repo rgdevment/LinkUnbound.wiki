@@ -25,7 +25,7 @@ The list shows nine rows at most; if you have more, the rest scroll underneath.
 | **`Ctrl+C`** (`⌘C`), or *Copy the address* | Copies the link and opens nothing |
 | **`Esc`**, or click outside | Puts the picker away without opening anything |
 
-A browser without a private mode (or a custom one without its *private window argument*) can't be opened privately; TaBear won't guess the switch, because a wrong one makes some browsers open an error page.
+A browser without a private mode (or a custom one without its *private window argument*) can't be opened privately; tabear won't guess the switch, because a wrong one makes some browsers open an error page.
 
 ## Remembering the choice: reaches
 
@@ -51,10 +51,10 @@ How rules compete and how to change them later is in [[Rules]].
 
 Under **Settings › Application › Picker**:
 
-- **TaBear** (the default): TaBear peeks over the picker, looks at the browser you point to and puts on a mask in private. Browsers sit in cards, three to a row.
+- **tabear** (the default): tabear peeks over the picker, looks at the browser you point to and puts on a mask in private. Browsers sit in cards, three to a row.
 - **Classic**: a compact list, one row per browser and profile.
 - **Tiles**: a sheet of tiles that shows every profile at a glance. Handy when you have many.
-- **Compact**: just the icons in a row, with TaBear peeking from behind; `←` `→` move between them.
+- **Compact**: just the icons in a row, with tabear peeking from behind; `←` `→` move between them.
 
 **Preview**, next to the looks, shows the picker over a sample link so you can try a look before keeping it; it opens nothing. With one or two browsers, the empty spaces offer to add a browser or a profile.
 
@@ -64,7 +64,7 @@ All four answer to the same keys.
 
 ## Updates in the picker
 
-When a new version is available, a strip appears at the top of the picker: *Version 2.x ready*, with **Update** and **Not now**. Pressing Update installs it and TaBear restarts on its own. More in [[Updates]].
+When a new version is available, a strip appears at the top of the picker: *Version 2.x ready*, with **Update** and **Not now**. Pressing Update installs it and tabear restarts on its own. More in [[Updates]].
 
 ## When something fails
 

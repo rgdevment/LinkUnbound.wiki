@@ -1,6 +1,6 @@
 # Links from other apps
 
-Any application can hand a link to TaBear through its own address, **`linkunbound://`**, even when TaBear is *not* the default browser. The link goes through the same rules and the same picker as a click.
+Any application can hand a link to tabear through its own address, **`linkunbound://`**, even when tabear is *not* the default browser. The link goes through the same rules and the same picker as a click.
 
 It's meant for developers who want their app to respect the user's browser choices, and for power users with scripts, launchers or automation tools.
 
@@ -42,7 +42,7 @@ open "linkunbound://open?url=https%3A%2F%2Fexample.com"
 - Nothing is sent back. The application that sent the link can't learn which browser opened it, whether a rule decided, or what the rules are. It can't tell whether the user cancelled either.
 - The address is held in memory while it's routed, like any other link. See [[Privacy]].
 
-## Checking that TaBear is installed
+## Checking that tabear is installed
 
 Ask the system whether the scheme exists before using it, and open the plain link when nothing answers.
 
@@ -57,5 +57,5 @@ If the answer is `OpenWith.exe`, treat it as *not installed*: that's Windows off
 
 ## Notes
 
-- The scheme is registered by the installer on Windows, and declared by the app itself on a Mac, so it goes away when TaBear is uninstalled. **Remove TaBear from Windows** in Settings › Maintenance removes it too.
+- The scheme is registered by the installer on Windows, and declared by the app itself on a Mac, so it goes away when tabear is uninstalled. **Remove tabear from Windows** in Settings › Maintenance removes it too.
 - The origin shown in the picker is still the app that was in front, as for any link.

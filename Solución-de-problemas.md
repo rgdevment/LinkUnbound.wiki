@@ -2,11 +2,11 @@
 
 ## Los enlaces siguen abriéndose en mi navegador de antes
 
-TaBear todavía no es el navegador predeterminado, o algo le quitó ese rol.
+tabear todavía no es el navegador predeterminado, o algo le quitó ese rol.
 
 1. Abre **Ajustes › Enlaces**. Si dice *Windows (macOS) todavía no envía los enlaces aquí*, sigue [[Primeros pasos|Primeros-pasos]].
-2. Si dice **TaBear no está recibiendo los enlaces**, el motivo y el botón que lo arregla están ahí mismo (normalmente **Reparar**). Consulta [[Ajustes|Ajustes#cuando-los-enlaces-no-llegan]].
-3. Algunos navegadores piden volver a ser predeterminados después de una actualización. Si dijiste que sí, vuelve a elegir TaBear.
+2. Si dice **tabear no está recibiendo los enlaces**, el motivo y el botón que lo arregla están ahí mismo (normalmente **Reparar**). Consulta [[Ajustes|Ajustes#cuando-los-enlaces-no-llegan]].
+3. Algunos navegadores piden volver a ser predeterminados después de una actualización. Si dijiste que sí, vuelve a elegir tabear.
 
 ## Teams u Outlook abren Edge
 
@@ -17,11 +17,11 @@ Los dos tienen un ajuste propio que decide adónde van sus enlaces, y es lo prim
 
 Microsoft cambia estos menús de lugar; si no están ahí, busca «abrir vínculos» o «hipervínculos».
 
-Lo que queda después es un canal que usan algunas aplicaciones de Microsoft (y los widgets y la búsqueda de Windows) para enviar enlaces **directamente a Edge**, saltándose el navegador predeterminado. Windows 11 ya no deja que otra aplicación se ponga en medio, así que ningún selector de navegador puede interceptarlos. Cuando uno de esos enlaces llega envuelto en un SafeLink, TaBear lo desenvuelve; el resto depende de Microsoft.
+Lo que queda después es un canal que usan algunas aplicaciones de Microsoft (y los widgets y la búsqueda de Windows) para enviar enlaces **directamente a Edge**, saltándose el navegador predeterminado. Windows 11 ya no deja que otra aplicación se ponga en medio, así que ningún selector de navegador puede interceptarlos. Cuando uno de esos enlaces llega envuelto en un SafeLink, tabear lo desenvuelve; el resto depende de Microsoft.
 
 ## El selector no aparece, no pasa nada
 
-- **TaBear no está funcionando.** Busca su ícono en la bandeja (detrás de la flecha `^` en Windows) o en la barra de menús. Si no está, abre TaBear desde el menú Inicio o desde Aplicaciones.
+- **tabear no está funcionando.** Busca su ícono en la bandeja (detrás de la flecha `^` en Windows) o en la barra de menús. Si no está, abre tabear desde el menú Inicio o desde Aplicaciones.
 - **Hay una regla para ese enlace.** Se abrió directamente en un navegador que quizás quedó detrás de otras ventanas. Con el aviso activado verás *Una regla decidió por …*; revisa **Ajustes › Reglas**.
 - **En Mac, se está ejecutando desde la imagen de disco.** Muévelo a Aplicaciones y ábrelo desde ahí.
 
@@ -29,11 +29,11 @@ Lo que queda después es un canal que usan algunas aplicaciones de Microsoft (y 
 
 Está entre los íconos ocultos, detrás de la `^` a la derecha de la barra de tareas. Windows deja ahí cada aplicación nueva hasta que la arrastras a la barra, o la activas en Configuración de Windows › Personalización › Barra de tareas › Otros iconos de la bandeja del sistema.
 
-Cerrar la ventana de ajustes nunca detiene TaBear; solo **Salir** en el menú de la bandeja lo hace.
+Cerrar la ventana de ajustes nunca detiene tabear; solo **Salir** en el menú de la bandeja lo hace.
 
 ## Un navegador no aparece en el selector
 
-1. **Ajustes › Navegadores › Volver a buscar navegadores.** Útil si lo instalaste después de TaBear.
+1. **Ajustes › Navegadores › Volver a buscar navegadores.** Útil si lo instalaste después de tabear.
 2. Revisa que no esté **oculto** (dice *oculto del selector*).
 3. Si el sistema no lo registra (navegadores portables, versiones de desarrollo), **añádelo a mano**. Consulta [[Navegadores y perfiles|Navegadores-y-perfiles]].
 
@@ -56,7 +56,7 @@ Así que si `docs.google.com` se abre en Brave cuando esperabas Chrome, revisa s
 
 ## Un navegador no abre en privado
 
-O no tiene modo privado, o TaBear no conoce su argumento. En un navegador personalizado, completa el **Argumento de ventana privada** en **Ajustes › Navegadores › Editar**.
+O no tiene modo privado, o tabear no conoce su argumento. En un navegador personalizado, completa el **Argumento de ventana privada** en **Ajustes › Navegadores › Editar**.
 
 ## Mensajes que puedes ver
 
@@ -69,7 +69,7 @@ O no tiene modo privado, o TaBear no conoce su argumento. En un navegador person
 | *No se pudo guardar la regla* | No se pudo escribir en la carpeta de datos. Revisa que el disco no esté lleno y que la carpeta sea tuya |
 | *Ningún navegador que ofrecer. Añade uno en Ajustes.* | Todos los navegadores están ocultos o no se detectó ninguno |
 
-Si `rules.json` está dañado, cierra TaBear, abre el archivo en un editor de texto y busca el problema (o restaura un respaldo), o usa **Ajustes › Mantenimiento › Restablecer la configuración** para empezar de cero. Un `preferences.json` que no se puede leer se aparta como `preferences.unread.json` y se usan los valores por defecto.
+Si `rules.json` está dañado, cierra tabear, abre el archivo en un editor de texto y busca el problema (o restaura un respaldo), o usa **Ajustes › Mantenimiento › Restablecer la configuración** para empezar de cero. Un `preferences.json` que no se puede leer se aparta como `preferences.unread.json` y se usan los valores por defecto.
 
 ## Windows muestra advertencias al instalar
 
@@ -78,14 +78,14 @@ El instalador de GitHub está firmado con un certificado autofirmado. Elige **Co
 ## Armar un informe
 
 1. Abre **Ajustes › Acerca de › Si algo va mal**.
-2. **Guardar informe…** escribe un archivo Markdown con la versión de TaBear, tu sistema, el estado del registro, tus navegadores, preferencias, reglas y los errores recientes. **No contiene las direcciones que visitas.** El mensaje en pantalla dice dónde quedó.
+2. **Guardar informe…** escribe un archivo Markdown con la versión de tabear, tu sistema, el estado del registro, tus navegadores, preferencias, reglas y los errores recientes. **No contiene las direcciones que visitas.** El mensaje en pantalla dice dónde quedó.
 3. Léelo: es texto plano. Nombra los sitios para los que tienes reglas; quita lo que prefieras no compartir.
 4. [Abre un reporte](https://github.com/rgdevment/LinkUnbound/issues/new) y adjúntalo.
 
 En el reporte, cuéntanos:
 
 - tu sistema y su versión;
-- la versión de TaBear (en **Ajustes › Acerca de**) y de dónde la instalaste (Store, winget, GitHub, Homebrew);
+- la versión de tabear (en **Ajustes › Acerca de**) y de dónde la instalaste (Store, winget, GitHub, Homebrew);
 - qué hiciste, qué esperabas y qué pasó en cambio;
 - la aplicación de donde vino el enlace y el navegador que esperabas.
 

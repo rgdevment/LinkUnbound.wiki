@@ -1,8 +1,8 @@
-# Traducir TaBear
+# Traducir tabear
 
 > Fuente de verdad: [TRANSLATING.md](https://github.com/rgdevment/LinkUnbound/blob/main/TRANSLATING.md) en el repositorio (en inglés). Esta página dice lo mismo.
 
-Puedes llevar TaBear a tu idioma, o corregir una traducción que suena mal, **sin escribir código**. Una traducción es una carpeta de archivos de texto y la puedes escribir y enviar desde la web de GitHub. Lleva una tarde como mucho, y puedes parar a la mitad: lo que no traduzcas sale en el idioma base o en inglés.
+Puedes llevar tabear a tu idioma, o corregir una traducción que suena mal, **sin escribir código**. Una traducción es una carpeta de archivos de texto y la puedes escribir y enviar desde la web de GitHub. Lleva una tarde como mucho, y puedes parar a la mitad: lo que no traduzcas sale en el idioma base o en inglés.
 
 ---
 
@@ -163,4 +163,4 @@ Si un mensaje no se entiende, deja un comentario en tu pull request y alguien de
 - **No pongas configuración ni notas de ninguna herramienta** en el pull request, solo la traducción.
 - Tu traducción se publica bajo la licencia del proyecto; mira [License and Rights](https://github.com/rgdevment/LinkUnbound/blob/main/CONTRIBUTING.md#license-and-rights).
 
-Gracias. Una traducción es lo más útil que puede dar a TaBear una persona que no programa.
+Gracias. Una traducción es lo más útil que puede dar a tabear una persona que no programa.

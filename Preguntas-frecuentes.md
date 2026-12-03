@@ -1,6 +1,6 @@
 # Preguntas frecuentes
 
-**¿Qué es TaBear, en una frase?**
+**¿Qué es tabear, en una frase?**
 Una aplicación pequeña que se convierte en tu navegador predeterminado y luego te deja elegir, para cada enlace, qué navegador y perfil real lo abre, o recuerda la elección por ti.
 
 **¿Para quién es?**
@@ -37,13 +37,13 @@ Sí. Los desenvuelve antes de revisar las reglas, así que las reglas ven el des
 Normalmente por un ajuste de esas aplicaciones; a veces por un canal hacia Edge que Windows 11 no deja interceptar a nadie. Consulta [[Solución de problemas|Solución-de-problemas#teams-u-outlook-abren-edge]].
 
 **¿Puede abrir archivos locales?**
-Documentos web, sí, si eliges TaBear para ellos: `.html`, `.pdf` y otros en Windows; `.html` y `.xhtml` en Mac.
+Documentos web, sí, si eliges tabear para ellos: `.html`, `.pdf` y otros en Windows; `.html` y `.xhtml` en Mac.
 
 **¿Tiene atajos de teclado?**
 En el selector: `1`–`9` para elegir, `Shift` para privado, `Ctrl+P` para fijar el modo privado, flechas o `Tab` para el alcance, `Ctrl+C` para copiar, `Esc` para cerrar (`⌘` en vez de `Ctrl` en Mac). En cualquier lugar: `Alt+Shift+L` abre los ajustes. Consulta [[El selector|El-selector]].
 
 **¿Puedo sincronizar las reglas entre equipos?**
-No viene incluido, a propósito: no hay nube. Las reglas son un archivo de texto (`rules.json`); puedes copiarlo a otro equipo con TaBear cerrado. En otro sistema, las reglas de aplicación pueden no coincidir, porque las aplicaciones se nombran distinto en Windows y en macOS.
+No viene incluido, a propósito: no hay nube. Las reglas son un archivo de texto (`rules.json`); puedes copiarlo a otro equipo con tabear cerrado. En otro sistema, las reglas de aplicación pueden no coincidir, porque las aplicaciones se nombran distinto en Windows y en macOS.
 
 **¿Funciona en Linux?**
 No, solo en Windows 10/11 y macOS 13 o posterior. Para Linux, [Junction](https://github.com/sonnyp/Junction) hace algo parecido.

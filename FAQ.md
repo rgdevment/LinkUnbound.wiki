@@ -1,6 +1,6 @@
 # FAQ
 
-**What is TaBear, in one sentence?**
+**What is tabear, in one sentence?**
 A small app that becomes your default browser and then lets you choose, for every link, which real browser and profile opens it, or remembers the choice for you.
 
 **Who is it for?**
@@ -37,13 +37,13 @@ Yes. It unwraps them before checking rules, so rules see the real destination, a
 Usually because of a setting in those apps; sometimes because of a channel to Edge that Windows 11 doesn't let anyone intercept. See [[Troubleshooting|Troubleshooting#teams-or-outlook-open-edge]].
 
 **Can it open local files?**
-Web documents, yes, if you choose TaBear for them: `.html`, `.pdf` and others on Windows; `.html` and `.xhtml` on a Mac.
+Web documents, yes, if you choose tabear for them: `.html`, `.pdf` and others on Windows; `.html` and `.xhtml` on a Mac.
 
 **Is there a keyboard shortcut?**
 In the picker: `1`–`9` to choose, `Shift` for private, `Ctrl+P` to pin private, arrows or `Tab` for the reach, `Ctrl+C` to copy, `Esc` to close (`⌘` instead of `Ctrl` on a Mac). Everywhere: `Alt+Shift+L` opens Settings. See [[The picker|The-Picker]].
 
 **Can I sync rules between computers?**
-Not built in, on purpose: there's no cloud. The rules are a plain file (`rules.json`); you can copy it to another computer with TaBear closed. On another system, app rules may not match, since apps are named differently on Windows and macOS.
+Not built in, on purpose: there's no cloud. The rules are a plain file (`rules.json`); you can copy it to another computer with tabear closed. On another system, app rules may not match, since apps are named differently on Windows and macOS.
 
 **Does it work on Linux?**
 No, only Windows 10/11 and macOS 13 or newer. For Linux, [Junction](https://github.com/sonnyp/Junction) does something similar.
